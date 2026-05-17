@@ -1,1 +1,1 @@
-Ai powered Plant Monitor for agriculture
+iWet smart bed wet monitoring system
