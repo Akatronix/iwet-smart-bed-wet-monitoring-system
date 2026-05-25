@@ -220,7 +220,7 @@ const IWetDashboard = () => {
                     <Thermometer className="w-4 h-4 text-white" />
                   </div>
                   <span className="text-sm font-semibold text-slate-700">
-                    Body Temp
+                    Room Temp
                   </span>
                 </div>
                 <Badge variant={currentTemp > 37.5 ? "warning" : "success"}>
